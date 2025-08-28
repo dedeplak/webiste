@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paspor Baru — Imigrasi Ngurah Rai</title>
+
+  <!-- Font Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind -->
+  <script>
+    tailwind = {
+      config: {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: { sans: ['Poppins', 'sans-serif'] },
+            colors: {
+              softBlue: '#dbeafe',
+              softPurple: '#ede9fe',
+              primary: '#64748b',
+              accent: '#7c3aed'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f0f9ff 0%, #f5f3ff 100%);
+      transition: background 0.4s ease, color 0.4s ease;
+    }
+    [data-theme="dark"] {
+      background: linear-gradient(135deg, #1e293b 0%, #312e81 100%);
+      color: #f4f4f5;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(16px);
+      border-radius: 1.5rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+    [data-theme="dark"] .card {
+      background: rgba(30, 41, 59, 0.75);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(124, 58, 237, 0.15);
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, #a78bfa, #7c3aed);
+      color: white;
+      border-radius: 1rem;
+      font-weight: 600;
+      padding: 0.75rem 1.5rem;
+      transition: all 0.3s ease;
+    }
+    .btn-primary:hover {
+      box-shadow: 0 8px 20px rgba(124, 58, 237, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.6s ease forwards;
+    }
+    @keyframes fadeInUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body data-theme="light">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/70 dark:bg-primary/30 backdrop-blur border-b border-slate-200 dark:border-slate-600">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-5 py-3">
+      <nav class="text-sm flex gap-2 text-slate-500 dark:text-slate-300">
+        <a href="index.html" class="hover:underline">Beranda</a> ›
+        <a href="page1.html" class="hover:underline">Menu Layanan Paspor</a> ›
+        <span class="font-semibold text-accent">Paspor Baru</span>
+      </nav>
+      <button id="theme-toggle" class="px-3 py-1 rounded-full text-xs flex items-center gap-1 bg-slate-100 dark:bg-slate-700">
+        <span id="theme-icon">🌙</span> Mode
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-5 py-10 grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+    <!-- Sidebar -->
+    <aside class="lg:col-span-4 fade-in" style="animation-delay:0.1s">
+      <h2 class="text-2xl font-bold mb-5">Paspor Baru</h2>
+      <div class="card overflow-hidden">
+        <nav class="flex flex-col divide-y divide-slate-200 dark:divide-slate-600">
+          <a href="#" class="px-5 py-3 hover:bg-softBlue/50 dark:hover:bg-primary/30 transition">Masyarakat Umum</a>
+          <a href="#" class="px-5 py-3 hover:bg-softBlue/50 dark:hover:bg-primary/30 transition">Anak di bawah 17 Tahun</a>
+          <a href="#" class="px-5 py-3 hover:bg-softBlue/50 dark:hover:bg-primary/30 transition">Anak Dwikewarganegaraan</a>
+          <a href="#" class="px-5 py-3 hover:bg-softBlue/50 dark:hover:bg-primary/30 transition">Calon Pekerja Migran Indonesia</a>
+          <a href="#" class="px-5 py-3 hover:bg-softBlue/50 dark:hover:bg-primary/30 transition">Haji / Umroh</a>
+          <a href="#" class="px-5 py-3 hover:bg-softBlue/50 dark:hover:bg-primary/30 transition">Luar Negeri</a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Content -->
+    <section class="lg:col-span-8 space-y-8">
+
+      <div class="card p-6 fade-in" style="animation-delay:0.2s">
+        <h3 class="text-lg font-semibold mb-2">Informasi Umum</h3>
+        <p class="text-sm leading-relaxed">
+          Permohonan paspor biasa dapat diajukan oleh warga negara Indonesia, baik di dalam maupun luar wilayah Indonesia...
+        </p>
+      </div>
+
+      <div class="card p-6 fade-in" style="animation-delay:0.3s">
+        <h3 class="text-lg font-semibold mb-2">Persyaratan</h3>
+        <ul class="list-disc pl-5 text-sm space-y-1">
+          <li>KTP yang masih berlaku</li>
+          <li>Kartu Keluarga</li>
+          <li>Akta kelahiran / buku nikah / ijazah</li>
+        </ul>
+      </div>
+
+      <div class="card p-6 fade-in" style="animation-delay:0.4s">
+        <h3 class="text-lg font-semibold mb-2">Prosedur</h3>
+        <ol class="list-decimal pl-5 text-sm space-y-1">
+          <li>Isi formulir permohonan</li>
+          <li>Siapkan dokumen persyaratan</li>
+          <li>Datang ke kantor imigrasi</li>
+        </ol>
+      </div>
+
+      <div class="flex gap-4 fade-in" style="animation-delay:0.5s">
+        <a href="#" class="btn-primary">Ajukan Sekarang →</a>
+        <a href="#" class="px-6 py-3 border border-slate-300 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800">Pelajari Lebih Lanjut</a>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Dark Mode Script -->
+  <script>
+    const toggle = document.getElementById('theme-toggle');
+    const icon = document.getElementById('theme-icon');
+    const root = document.body;
+
+    function setTheme(dark) {
+      root.setAttribute('data-theme', dark ? 'dark' : 'light');
+      icon.textContent = dark ? '🌞' : '🌙';
+      localStorage.setItem('theme', dark ? 'dark' : 'light');
+    }
+
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') setTheme(true);
+    else if (savedTheme === 'light') setTheme(false);
+    else if (window.matchMedia('(prefers-color-scheme: dark)').matches) setTheme(true);
+
+    toggle.addEventListener('click', () => {
+      setTheme(root.getAttribute('data-theme') !== 'dark');
+    });
+  </script>
+</body>
+</html>
